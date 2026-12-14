@@ -64,7 +64,7 @@
 "src": "assets/logos/kamioka.ico"
 },
 "kandilli": {
-"from": "http://www.koeri.boun.edu.tr/favicon.ico",
+"from": "https://icons.duckduckgo.com/ip3/www.koeri.boun.edu.tr.ico",
 "src": "assets/logos/kandilli.ico"
 },
 "kittpeak": {
@@ -140,7 +140,7 @@
 "src": "assets/logos/salt.png"
 },
 "sanae": {
-"from": "https://www.sanap.ac.za/wp-content/uploads/2022/03/cropped-FAVICONHDx-1-32x32.jpg",
+"from": "https://icons.duckduckgo.com/ip3/www.sanap.ac.za.ico",
 "src": "assets/logos/sanae.jpg"
 },
 "snolab": {
