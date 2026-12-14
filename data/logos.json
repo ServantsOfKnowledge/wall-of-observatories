@@ -1,1 +1,182 @@
-{}
+{
+"abisko": {
+"from": "https://icons.duckduckgo.com/ip3/www.polar.se.ico",
+"src": "assets/logos/abisko.png"
+},
+"alma": {
+"from": "https://www.almaobservatory.org/wp-content/themes/alma-v3.0/favicon.png",
+"src": "assets/logos/alma.png"
+},
+"bci": {
+"from": "https://icons.duckduckgo.com/ip3/stri.si.edu.ico",
+"src": "assets/logos/bci.ico"
+},
+"beijing-ancient": {
+"from": "https://icons.duckduckgo.com/ip3/www.bjp.org.cn.ico",
+"src": "assets/logos/beijing-ancient.ico"
+},
+"bluehill": {
+"from": "https://icons.duckduckgo.com/ip3/bluehill.org.ico",
+"src": "assets/logos/bluehill.ico"
+},
+"byurakan": {
+"from": "https://bao.am/favicon.ico",
+"src": "assets/logos/byurakan.ico"
+},
+"cdrs": {
+"from": "https://www.darwinfoundation.org/static/src/img/favicon.8085cb2f2400.ico",
+"src": "assets/logos/cdrs.ico"
+},
+"concordia": {
+"from": "https://institut-polaire.fr/apple-touch-icon.png",
+"src": "assets/logos/concordia.png"
+},
+"ctio": {
+"from": "https://noirlab.edu/public/static/images/favicon/apple-touch-icon.f95555839091.png",
+"src": "assets/logos/ctio.png"
+},
+"entoto": {
+"from": "https://dataresulthk.net/img/j4d.webp",
+"src": "assets/logos/entoto.webp"
+},
+"greenbank": {
+"from": "https://i0.wp.com/greenbankobservatory.org/wp-content/uploads/2020/02/green-bank-logo1.png?fit=180%2C99&ssl=1",
+"src": "assets/logos/greenbank.png"
+},
+"hartrao": {
+"from": "https://www.sarao.ac.za/wp-content/uploads/2023/03/apple-touch-icon.png",
+"src": "assets/logos/hartrao.png"
+},
+"hess": {
+"from": "https://hess-experiment.eu/wp-content/uploads/2024/10/cropped-favicon-180x180.png",
+"src": "assets/logos/hess.png"
+},
+"icecube": {
+"from": "https://icecube.wisc.edu/wp-content/uploads/2020/01/cropped-ice-cube-logo.png",
+"src": "assets/logos/icecube.png"
+},
+"jodrell": {
+"from": "https://jodrellbank.net/wp-content/uploads/2026/10/jodrell-favicon-512-300x300.png",
+"src": "assets/logos/jodrell.png"
+},
+"kamioka": {
+"from": "https://www-sk.icrr.u-tokyo.ac.jp/common/img/favicon_sk.ico",
+"src": "assets/logos/kamioka.ico"
+},
+"kandilli": {
+"from": "http://www.koeri.boun.edu.tr/favicon.ico",
+"src": "assets/logos/kandilli.ico"
+},
+"kittpeak": {
+"from": "https://noirlab.edu/public/static/images/favicon/apple-touch-icon.f95555839091.png",
+"src": "assets/logos/kittpeak.png"
+},
+"kottamia": {
+"from": "https://www.nriag.sci.eg/wp-content/uploads/2019/11/cropped-NRIAG_Logo-2-180x180.jpg",
+"src": "assets/logos/kottamia.jpg"
+},
+"maunakea": {
+"from": "https://images.squarespace-cdn.com/content/v1/6626f75b12ca6236f05d61ea/0457fd2d-15cc-41ef-a8ae-626b6aa60119/favicon.ico?format=100w",
+"src": "assets/logos/maunakea.png"
+},
+"mawson": {
+"from": "https://www.antarctica.gov.au/apple-touch-icon.png",
+"src": "assets/logos/mawson.png"
+},
+"mbl": {
+"from": "https://icons.duckduckgo.com/ip3/www.mbl.edu.ico",
+"src": "assets/logos/mbl.ico"
+},
+"mtabu": {
+"from": "https://icons.duckduckgo.com/ip3/www.prl.res.in.ico",
+"src": "assets/logos/mtabu.png"
+},
+"mtwilson": {
+"from": "https://icons.duckduckgo.com/ip3/www.mtwilson.edu.ico",
+"src": "assets/logos/mtwilson.webp"
+},
+"neumayer": {
+"from": "https://www.awi.de/_assets/978631966794c5093250775de182779d/Images/AWI/favicon.ico",
+"src": "assets/logos/neumayer.ico"
+},
+"nobeyama": {
+"from": "https://www.nro.nao.ac.jp/wp-content/uploads/2026/06/cropped-site-icon-nro-1-180x180.png",
+"src": "assets/logos/nobeyama.png"
+},
+"palomar": {
+"from": "https://sites.astro.caltech.edu/palomar/branding/apple-touch-icon.png?v=1",
+"src": "assets/logos/palomar.png"
+},
+"paranal": {
+"from": "https://www.eso.org/public/archives/favicon.ico",
+"src": "assets/logos/paranal.ico"
+},
+"paris": {
+"from": "https://observatoiredeparis.psl.eu/local/cache-gd2/db/7782b36a652f5b014809ee71693270.png?1796305809",
+"src": "assets/logos/paris.png"
+},
+"picdumidi": {
+"from": "https://www.datocms-assets.com/120057/1713964751-favicon-pic.png",
+"src": "assets/logos/picdumidi.png"
+},
+"pulkovo": {
+"from": "https://www.gaoran.ru/wp-content/themes/gaoran/fav/apple-icon-180x180.png",
+"src": "assets/logos/pulkovo.png"
+},
+"purple": {
+"from": "http://api.cas.cn/favicon/pmo.ico",
+"src": "assets/logos/purple.ico"
+},
+"roque": {
+"from": "https://www.iac.es/themes/custom/iac_venus/favicon.ico",
+"src": "assets/logos/roque.ico"
+},
+"rubin": {
+"from": "https://rubinobservatory.org/apple-touch-icon.png",
+"src": "assets/logos/rubin.png"
+},
+"salt": {
+"from": "https://www.salt.ac.za/wp-content/uploads/2019/10/favicon.png",
+"src": "assets/logos/salt.png"
+},
+"sanae": {
+"from": "https://www.sanap.ac.za/wp-content/uploads/2022/03/cropped-FAVICONHDx-1-32x32.jpg",
+"src": "assets/logos/sanae.jpg"
+},
+"snolab": {
+"from": "https://www.snolab.ca/wp-content/uploads/2020/08/cropped-favicon-1-180x180.png",
+"src": "assets/logos/snolab.png"
+},
+"sodankyla": {
+"from": "https://www.sgo.fi/favicon.ico",
+"src": "assets/logos/sodankyla.ico"
+},
+"summit": {
+"from": "https://geo-summit.org/sites/default/files/favicon2.ico",
+"src": "assets/logos/summit.ico"
+},
+"syowa": {
+"from": "https://www.nipr.ac.jp/favicon.ico",
+"src": "assets/logos/syowa.ico"
+},
+"teide": {
+"from": "https://www.iac.es/themes/custom/iac_venus/favicon.ico",
+"src": "assets/logos/teide.ico"
+},
+"udaipur": {
+"from": "https://icons.duckduckgo.com/ip3/www.prl.res.in.ico",
+"src": "assets/logos/udaipur.png"
+},
+"vbo": {
+"from": "https://www.iiap.res.in/static/images/favicon_1.gif",
+"src": "assets/logos/vbo.gif"
+},
+"vla": {
+"from": "https://public.nrao.edu/wp-content/uploads/2017/11/logo-icon.png",
+"src": "assets/logos/vla.png"
+},
+"yerkes": {
+"from": "https://yerkesobservatory.org/wp-content/uploads/2026/06/cropped-YO_BIP-Logos_Primary-White-2-180x180.png",
+"src": "assets/logos/yerkes.png"
+}
+}
