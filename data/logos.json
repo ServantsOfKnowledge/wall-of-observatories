@@ -1,11 +1,15 @@
 {
 "abisko": {
-"from": "https://icons.duckduckgo.com/ip3/www.polar.se.ico",
-"src": "assets/logos/abisko.png"
+"from": "https://www.polar.se/favicon.ico",
+"src": "assets/logos/abisko.ico"
 },
 "alma": {
 "from": "https://www.almaobservatory.org/wp-content/themes/alma-v3.0/favicon.png",
 "src": "assets/logos/alma.png"
+},
+"aries": {
+"from": "https://www.aries.res.in/sites/default/files/aries_favicon.png",
+"src": "assets/logos/aries.png"
 },
 "bci": {
 "from": "https://icons.duckduckgo.com/ip3/stri.si.edu.ico",
@@ -112,7 +116,7 @@
 "src": "assets/logos/paranal.ico"
 },
 "paris": {
-"from": "https://observatoiredeparis.psl.eu/local/cache-gd2/db/7782b36a652f5b014809ee71693270.png?1796305809",
+"from": "https://observatoiredeparis.psl.eu/local/cache-gd2/db/7782b36a652f5b014809ee71693270.png?1797423002",
 "src": "assets/logos/paris.png"
 },
 "picdumidi": {
@@ -140,7 +144,7 @@
 "src": "assets/logos/salt.png"
 },
 "sanae": {
-"from": "https://icons.duckduckgo.com/ip3/www.sanap.ac.za.ico",
+"from": "https://www.sanap.ac.za/wp-content/uploads/2022/03/cropped-FAVICONHDx-1-32x32.jpg",
 "src": "assets/logos/sanae.jpg"
 },
 "snolab": {
